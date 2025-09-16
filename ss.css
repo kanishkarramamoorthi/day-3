@@ -1,0 +1,26 @@
+button:hover{
+
+    color: aliceblue;
+    
+}
+button{
+    
+
+    
+    border-radius: 25px;
+}
+
+body{
+    background-image: url('OIP.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+        
+}
+table{
+    background-image: url('biege.webp');
+
+}  
+
+    
+
+    
